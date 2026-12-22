@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide - Eject Explainer</title>
+<meta name="description" content="Install Eject Explainer and fix common USB eject problems.">
+<meta property="og:title" content="User guide - Eject Explainer">
+<meta property="og:description" content="Install Eject Explainer and fix common USB eject problems.">
+<link rel="canonical" href="https://eject-explainer.github.io/guide/">
+<meta property="og:url" content="https://eject-explainer.github.io/guide/">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><span class="light"></span>Eject Explainer</a>
+<nav><a href="/#download">Download</a><a href="/guide/">User guide</a><a href="/#releases-title">Bug fixes</a><a href="https://github.com/eject-explainer/eject-explainer">GitHub</a></nav>
+</div></header>
+<main>
+<div class="wrap"><article class="band">
+<h1>User guide</h1>
+<h2>Install</h2>
+<ol><li>Download the installer from the <a href="/#download">home page</a> and run it.</li>
+<li>If SmartScreen appears, check that the file came from this project, then choose More info and Run anyway.</li>
+<li>Open Eject Explainer from the Start menu.</li></ol>
+<h2>Eject your first drive</h2>
+<ol><li>Plug in the drive and pick it in the list.</li><li>Press Eject, or Ctrl+E.</li><li>Unplug when the light turns green.</li></ol>
+<img class="demo" loading="lazy" src="/media/demo-busy.gif" alt="Animated: eject, amber light, close VLC, eject again, green light">
+<h2>System tray and startup</h2>
+<p>Closing the window keeps the app in the system tray. Click the icon to open it, or right-click to eject a drive or exit. The installed app starts hidden when you sign in; turn that off under Options, Start with Windows.</p>
+<h2>Menus</h2>
+<table>
+<tr><th>Menu</th><th>What you can do</th></tr>
+<tr><td>File</td><td>Refresh drives (F5), save a report (Ctrl+S), exit (Ctrl+Q)</td></tr>
+<tr><td>Drive</td><td>Eject (Ctrl+E), open in Explorer (Ctrl+O), retry automatically while busy</td></tr>
+<tr><td>View</td><td>Activity history, always on top, light or dark theme</td></tr>
+<tr><td>Options</td><td>Start with Windows, close button keeps the app in the tray</td></tr>
+<tr><td>Tools</td><td>Task Manager, Resource Monitor, Disk Management, Indexing Options, Windows Safely Remove Hardware</td></tr>
+<tr><td>Help</td><td>Getting started (F1), updates, error details, log folder</td></tr>
+</table>
+<h2>Fix common problems</h2>
+<h3>The drive is busy</h3>
+<p>A program has a file or folder on the drive open.</p>
+<p><strong>What to do:</strong> Select the row, save your work, close the program and eject again. For Windows processes, wait a minute.</p>
+<details><summary>Watch it</summary><img class="demo" loading="lazy" src="/media/demo-busy.gif" alt="Animated: closing the program that holds the drive"></details>
+<h3>Windows names no program</h3>
+<p>Windows refused but did not record which program did it.</p>
+<p><strong>What to do:</strong> Close folders, previews and command prompts on the drive, then retry.</p>
+<details><summary>Watch it</summary><img class="demo" loading="lazy" src="/media/no-program-named.gif" alt="Animated: the message when no program is named"></details>
+<h3>Something went wrong</h3>
+<p>The eject request itself failed, for example because the drive was already unplugged.</p>
+<p><strong>What to do:</strong> Press Refresh. If it keeps happening, choose Help, Copy error details and paste them into a bug report.</p>
+<details><summary>Watch it</summary><img class="demo" loading="lazy" src="/media/something-went-wrong.gif" alt="Animated: an error shown in the app"></details>
+<h3>No USB drive found</h3>
+<p>Windows does not see a drive on the USB bus, or it has no drive letter.</p>
+<p><strong>What to do:</strong> Press F5, try another port, and check Tools, Disk Management.</p>
+<details><summary>Watch it</summary><img class="demo" loading="lazy" src="/media/no-drive-found.gif" alt="Animated: an empty drive list, then Refresh"></details>
+<h2>Uninstall</h2><p>Open Windows Settings, then Apps, find Eject Explainer and choose Uninstall.</p>
+</article></div>
+</main>
+<footer><div class="wrap">Free and open source under the MIT License. <a href="https://github.com/eject-explainer/eject-explainer/issues">Report a bug</a></div></footer>
+<script src="/app.js"></script>
+</body>
+</html>

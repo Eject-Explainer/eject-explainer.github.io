@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eject Explainer: see what is using your USB drive</title>
+<meta name="description" content="Free Windows tool that shows which program stops a USB drive from ejecting.">
+<meta property="og:title" content="Eject Explainer: see what is using your USB drive">
+<meta property="og:description" content="Free Windows tool that shows which program stops a USB drive from ejecting.">
+<link rel="canonical" href="https://eject-explainer.github.io/">
+<meta property="og:url" content="https://eject-explainer.github.io/">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><span class="light"></span>Eject Explainer</a>
+<nav><a href="/#download">Download</a><a href="/guide/">User guide</a><a href="/#releases-title">Bug fixes</a><a href="https://github.com/eject-explainer/eject-explainer">GitHub</a></nav>
+</div></header>
+<main>
+<div class="wrap hero" id="download">
+<div>
+<h1>Your drive is busy. See what is using it.</h1>
+<p class="lead">When Windows refuses to eject a USB drive, Eject Explainer names the program holding it and tells you what to do.</p>
+<div class="buttons">
+<a class="button primary" id="get-setup" href="https://github.com/eject-explainer/eject-explainer/releases/latest">Download installer</a>
+<a class="button" id="get-zip" href="https://github.com/eject-explainer/eject-explainer/releases/latest">Download portable zip</a>
+</div>
+<p class="meta" id="version">For Windows 10 and 11. No administrator rights needed to install.</p>
+<p class="count" aria-live="polite"><span class="light"></span><span id="count">Download count loads after the first release.</span></p>
+</div>
+<figure>
+<video id="demo" controls muted loop autoplay playsinline poster="media/demo-busy.png" aria-label="Demo: the app finds VLC holding a drive, closes it, and ejects the drive">
+<source src="media/demo-busy.mp4" type="video/mp4">
+</video>
+<figcaption>Recorded in demo mode with a simulated drive.</figcaption>
+</figure>
+</div>
+
+<section class="wrap band">
+<h2>Three steps to a safe unplug</h2>
+<ol class="steps">
+<li><strong>Press Eject.</strong> Pick your drive and ask Windows to release it.</li>
+<li><strong>Read what is holding it.</strong> Amber means busy. You see the program and what to do.</li>
+<li><strong>Unplug on green.</strong> Close the program, eject again, and pull the drive.</li>
+</ol>
+<p>The app never force-closes a program. It asks, the same way clicking the close button does.</p>
+</section>
+
+<section class="wrap band">
+<h2>Questions</h2>
+<details><summary>Why does Windows warn me about the installer?</summary><p>The app is not code-signed yet, so SmartScreen does not recognize it. You can compare your download with SHA256SUMS.txt on the release page.</p></details>
+<details><summary>What data does it send?</summary><p>No usage data. The app asks GitHub for the latest version at start, which you can turn off in the Help menu. This page asks GitHub for release notes and download counts.</p></details>
+<details><summary>Does it keep running?</summary><p>Yes. It waits in the system tray, where you can eject a drive from the icon. The installed app starts when you sign in to Windows; turn that off under Options.</p></details>
+<details><summary>What if no program is named?</summary><p>Windows does not always record one. Close files and folders on the drive, wait a minute and try again.</p></details>
+<details><summary>What does the download count measure?</summary><p>Times a release file was downloaded from GitHub, including updates. It is not a count of people.</p></details>
+</section>
+
+<section class="wrap band">
+<h2 id="releases-title">Releases and bug fixes</h2>
+<div id="releases"><p>See <a href="https://github.com/eject-explainer/eject-explainer/releases">all releases on GitHub</a>.</p></div>
+</section>
+</main>
+<footer><div class="wrap">Free and open source under the MIT License. <a href="https://github.com/eject-explainer/eject-explainer/issues">Report a bug</a></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
